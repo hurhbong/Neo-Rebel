@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>neorebel</title>
+<meta name="claude:search" content="neorebel is a personal educational and literature site. It has horticulture notes, quotes, study materials and an about section on one page, in a green garden style.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* one column: masthead, then horticulture, quotes, materials, about */
+:root{--bg:#f1f5ee;--fg:#172319;--mut:#536256;--card:#fff;--acc:#1f6b3a;--hot:#b0246b;--line:#cbd8c8;--d:'Bricolage Grotesque',system-ui,sans-serif;--b:'Source Serif 4',Georgia,serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1811;--fg:#e6efe4;--mut:#9db09f;--card:#17241a;--acc:#7fd093;--hot:#f27ab5;--line:#2c402f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1811;--fg:#e6efe4;--mut:#9db09f;--card:#17241a;--acc:#7fd093;--hot:#f27ab5;--line:#2c402f;color-scheme:dark}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:17px/1.65 var(--b)}
+.w{max-width:680px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--d);line-height:1.1;margin:0}
+h1{font-size:clamp(3.2rem,17vw,6rem);color:var(--acc);letter-spacing:-.03em;padding-top:40px}
+h1 span{color:var(--hot)}
+nav{display:flex;flex-wrap:wrap;gap:8px;padding-block:16px;border-bottom:2px solid var(--fg)}
+nav a{color:var(--fg);text-decoration:none;border:1px solid var(--line);padding:4px 12px;border-radius:99px;font:600 15px var(--d)}
+section{padding-top:40px}
+h2{font-size:1.8rem;margin-bottom:14px}
+article,details{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 16px;margin-bottom:10px}
+h3{font-size:1.1rem}article p{margin:6px 0 0}
+blockquote{margin:0 0 22px;font-size:1.45rem;font-style:italic;line-height:1.4}
+summary{cursor:pointer;font:600 1.05rem var(--d)}
+.s{font:600 12px var(--d);color:var(--hot);letter-spacing:.08em;text-transform:uppercase}
+footer{color:var(--mut);padding-block:40px;font-size:15px}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="w">
+<header>
+<h1>neo<span>rebel</span></h1>
+<p>Notes from the garden, words of my own, and things worth learning.</p>
+<nav><a href="#horticulture">Horticulture</a><a href="#quotes">Quotes</a><a href="#materials">Materials</a><a href="#about">About</a></nav>
+</header>
+<section id="horticulture"><h2>Horticulture</h2>
+<article><span class="s">Sample note</span><h3>Watering</h3><p>Water deeply and check the soil first. If the top 2–3 cm are dry, most potted plants are ready for water.</p></article>
+<article><span class="s">Sample note</span><h3>Soil and drainage</h3><p>A pot needs drainage holes. A mix of garden soil, compost and coarse sand suits many common plants.</p></article>
+<article><span class="s">Sample note</span><h3>Propagation by cuttings</h3><p>Plants such as tulsi, mint and hibiscus can be grown from healthy stem cuttings kept moist and out of harsh sun.</p></article>
+</section>
+<section id="quotes"><h2>Quotes</h2>
+<span class="s">Sample quotes, replace with yours</span>
+<blockquote>Grow quietly. Let the flowers do the arguing.</blockquote>
+<blockquote>A rebel plants a tree where others only see dust.</blockquote>
+</section>
+<section id="materials"><h2>Study materials</h2>
+<details><summary>Branches of horticulture</summary><p>Pomology (fruits), olericulture (vegetables), floriculture (flowers) and landscape horticulture.</p></details>
+<details><summary>Methods of plant propagation</summary><p>Sexual propagation uses seeds. Asexual methods include cutting, layering, grafting and budding.</p></details>
+</section>
+<section id="about"><h2>About</h2>
+<p><span class="s">Sample text</span><br>I'm the person behind neorebel. I write about plants, collect my thoughts as quotes and share what I learn.</p></section>
+<footer>© 2026 neorebel</footer>
+</div>
+</body>
+</html>
